@@ -16,5 +16,5 @@ Users will generate / import keys in the KEYSPACE app.  Users can then create tr
 
 Data will be signed using the keys, and both data and signature published to IPFS.  Data discovery methods include publishing key and IPFS content hash to a centralized location, publishing the IPFS hash to a blockchain transaction (can even send it to the [same address](https://live.blockcypher.com/btc/address/1o1oiXfMHPXMY6kxeZfXSHsYKWp9DqtU7/)), or using the [IPNS hash derived from the key](https://github.com/DigitalArsenal/keyconvert/blob/main/src/keyconvert.ts#L195) to point an Ethereum Name Service ([ENS](https://ens.domains/)) domain to published IPFS data, [like this example](https://ipfs.io/ipns/celestrak.eth/).
 
-
+Data will be compliant with the standards at [SpaceDataStandards.org](https://spacedatastandards.org/).
 
