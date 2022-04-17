@@ -12,4 +12,9 @@ Currently, publishing any other space data usually means self-hosting it (making
 
 ## Concept
 
-Users will generate / import keys in the KEYSPACE app.  They can use the Ethereum Name Service ([ENS](https://ens.domains/)) to associate a name with their keys.  
+Users will generate / import keys in the KEYSPACE app.  Users can then create trust relationships using [GPG/PGP](https://gpgtools.tenderapp.com/kb/faq/what-is-ownertrust-trust-levels-explained) trust levels.  This is done by writing the trust level data in a transaction between two keys/addresses using [OP_RETURN](https://en.bitcoin.it/wiki/OP_RETURN) field for Bitcoin or the [extraData](https://ethereum.github.io/yellowpaper/paper.pdf) field for Ethereum.  The KEYSPACE app (or any app that can access the blockchain) will be able to read the "[web of trust](https://en.wikipedia.org/wiki/Web_of_trust)" from the blockchain.
+
+Data will be signed using the keys, and both data and signature published to IPFS.  Data discovery methods include publishing key and IPFS content hash to a centralized location, publishing the IPFS hash to a blockchain transaction (can even send it to the [same address](https://live.blockcypher.com/btc/address/1o1oiXfMHPXMY6kxeZfXSHsYKWp9DqtU7/)), or using the [IPNS hash derived from the key](https://github.com/DigitalArsenal/keyconvert/blob/main/src/keyconvert.ts#L195) to point an Ethereum Name Service ([ENS](https://ens.domains/)) domain to published IPFS data, [like this example](https://ipfs.io/ipns/celestrak.eth/).
+
+
+
